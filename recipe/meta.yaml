@@ -1,5 +1,5 @@
 {% set name = "nested-pandas" %}
-{% set version = "0.7.3" %}
+{% set version = "0.7.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/nested_pandas-{{ version }}.tar.gz
-  sha256: 62227acbcaf2e7d9678afcd9d7e7ec06aff5536b986f1bc17f1f66dbf1dc3fdc
+  sha256: d3142243c2223611574bd1d9fba5bebabf6757753d4733b62662277326560640
 
 build:
   noarch: python
